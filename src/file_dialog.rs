@@ -3196,7 +3196,7 @@ impl FileDialog {
 /// Implementation
 impl FileDialog {
     /// Get the file filter the user currently selected.
-    fn get_selected_file_filter(&self) -> Option<&FileFilter> {
+    pub fn get_selected_file_filter(&self) -> Option<&FileFilter> {
         self.selected_file_filter
             .and_then(|id| self.config.file_filters.iter().find(|p| p.id == id))
     }
@@ -3220,7 +3220,7 @@ impl FileDialog {
     }
 
     /// Get the save extension the user currently selected.
-    fn get_selected_save_extension(&self) -> Option<&SaveExtension> {
+    pub fn get_selected_save_extension(&self) -> Option<&SaveExtension> {
         self.selected_save_extension
             .and_then(|id| self.config.save_extensions.iter().find(|p| p.id == id))
     }
