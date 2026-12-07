@@ -34,7 +34,7 @@ The latest changes included in the next release can be found in the
 [CHANGELOG.md](https://github.com/jannistpl/egui-file-dialog/blob/main/CHANGELOG.md)
 file.
 
-**NOTE**: Version `v0.16.0` of `egui-file-dialog` bundles `monochrome_emoji_fonts` by default to
+**NOTE**: Version `>=v0.16.0` of `egui-file-dialog` bundles `monochrome_emoji_fonts` by default to
 preserve the look and feel of the file dialog in versions prior to egui `0.37`.
 
 This behavior can be disabled by deactivating the `default_fonts` feature of `egui-file-dialog`.
@@ -85,7 +85,7 @@ Cargo.toml:
 ```toml
 [dependencies]
 eframe = "0.38.0"
-egui-file-dialog = "0.16.0"
+egui-file-dialog = "0.17.0"
 ```
 
 main.rs:
