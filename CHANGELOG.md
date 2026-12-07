@@ -2,8 +2,13 @@
 
 ## Unreleased
 
+### 🚨 Breaking Changes
+
+- Update `egui` from version `0.37` to version `0.38` [#347](https://github.com/jannistpl/egui-file-dialog/pull/347) (thanks [@Lori-Shu](https://github.com/Lori-Shu)!)
+
 ### 🔧 Changes
 
+- Make `FileDialog::get_selected_file_filter` and `FileDialog::get_selected_save_extension` public [#345](https://github.com/jannistpl/egui-file-dialog/pull/345) (thanks [@rodrigorc](https://github.com/rodrigorc)!)
 - Fix new clippy errors [#348](https://github.com/jannistpl/egui-file-dialog/pull/348)
 
 ## 2026-09-11 - v0.16.0 - egui update

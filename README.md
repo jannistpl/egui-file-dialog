@@ -84,7 +84,7 @@ Cargo.toml:
 
 ```toml
 [dependencies]
-eframe = "0.37.0"
+eframe = "0.38.0"
 egui-file-dialog = "0.16.0"
 ```
 
