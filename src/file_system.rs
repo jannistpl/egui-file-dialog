@@ -176,9 +176,5 @@ fn is_path_hidden(path: &Path) -> bool {
         return false;
     };
 
-    if s.starts_with('.') {
-        return true;
-    }
-
-    false
+    s.starts_with('.')
 }
